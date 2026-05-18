@@ -1,0 +1,281 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+
+
+nav{
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+    position:relative;
+}
+
+nav ul li a::after{
+    content:'';
+    width:0%;
+    height:2px;
+    background:#38bdf8;
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+
+
+.home{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    margin-bottom:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+}
+
+.home h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.home p{
+    font-size:24px;
+    color:#dbeafe;
+    margin-bottom:25px;
+}
+
+.home button{
+    padding:14px 35px;
+    border:none;
+    background:#38bdf8;
+    color:white;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.home button:hover{
+    background:white;
+    color:#0f172a;
+    transform:scale(1.05);
+}
+
+
+
+section{
+    padding:90px 12%;
+}
+
+section h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+    color:#0f172a;
+    position:relative;
+}
+
+section h2::after{
+    content:'';
+    width:80px;
+    height:4px;
+    background:#38bdf8;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-10px;
+    border-radius:5px;
+}
+
+
+
+#about p{
+    max-width:850px;
+    margin:auto;
+    font-size:20px;
+    text-align:center;
+    color:#555;
+}
+
+
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.skill{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+    background:#38bdf8;
+    color:white;
+}
+
+
+
+.education-list{
+    max-width:700px;
+    margin:auto;
+    list-style:none;
+}
+
+.education-list li{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-left:6px solid #38bdf8;
+    border-radius:10px;
+    font-size:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+
+form{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:17px;
+    outline:none;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color:#38bdf8;
+}
+
+form textarea{
+    height:150px;
+    resize:none;
+}
+
+form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#38bdf8;
+    color:white;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#0f172a;
+}
+
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    nav ul{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav ul li{
+        margin:10px;
+    }
+
+    .home h1{
+        font-size:40px;
+    }
+
+    .home p{
+        font-size:18px;
+    }
+
+    section{
+        padding:70px 8%;
+    }
+}
